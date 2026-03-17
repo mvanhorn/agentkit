@@ -1,6 +1,6 @@
 {
   "name": "dtelecom-voice-agent",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Voice AI agent using Coinbase AgentKit + dTelecom",
   "scripts": {
